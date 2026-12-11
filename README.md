@@ -11,4 +11,3 @@ Mobile: left joystick, right buttons (auto-aims at nearest enemy).
 - Training Dojo: respawning dummies, practice every skill.
 - Survival: endless waves of rogues, assassins, guards, beasts.
 - Boss: Nate (unlocks at level 3). Three phases (70% / 35% health). Red circles are telegraphed attacks: move out before they fill. Dash (Shift) grants brief invulnerability.
-jjh
